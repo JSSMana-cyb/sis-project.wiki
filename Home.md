@@ -11,7 +11,7 @@ orchestrated with Bash scripts (no Docker Compose).
 
 ## Links
 - Project board: https://github.com/users/JSSMana-cyb/projects/4
-- Docker Hub image: (will be added in Week 2)
+- Docker Hub image: https://hub.docker.com/r/jsscyb/sis-project-app
 ## Pages
 - Weekly notes: [[Week 2 Progress|Week-2-Progress]], [[Week 3 Progress|Week-3-Progress]]
 - [[Architecture]] · [[Bash Scripts|Bash-Scripts]] · [[Testing and CI|Testing-and-CI]]
